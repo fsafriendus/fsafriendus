@@ -1,4 +1,4 @@
-## Hi there 👋
+
 ![FSA Friend Banner](./Cover%201200x340%401x.png)
 <!--
 **fsafriendus/fsafriendus** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
